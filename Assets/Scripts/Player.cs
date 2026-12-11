@@ -10,8 +10,34 @@ public class Player : MonoBehaviour
 
     [SerializeField] private float rotationSpeed;
 
+    public GameObject health1Sprite;
+    public GameObject health2Sprite;
+    public GameObject health3Sprite;
+
+    SpriteRenderer health1SpriteRenderer;
+    SpriteRenderer health2SpriteRenderer;
+    SpriteRenderer health3SpriteRenderer;
+    [SerializeField] public Sprite hashealthsprite;
+    [SerializeField] public Sprite DoesntHaveHealthsprite;
+
+
+    int maxhealth = 3;
+    public int currenthealth;
+
+    private void Start()
+    {
+        currenthealth = maxhealth;
+    }
+
+
+
+
+
     private void Update()
     {
+
+
+
         float horizontalInput = Input.GetAxis("Horizontal");
         float verticalInput = Input.GetAxis("Vertical");
 
@@ -31,6 +57,45 @@ public class Player : MonoBehaviour
         {
             StartCoroutine(attack());
         }
+
+        if(health1Sprite != null)
+        {
+            if(currenthealth > 0)
+            {
+                health1SpriteRenderer.sprite = health1Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+            }
+            if(currenthealth > 1)
+            {
+                health2SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+            }
+            if(currenthealth < 2)
+            {
+                health2SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+            }
+            if(currenthealth > 2)
+            {
+                health3SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+            }
+            if(currenthealth < 3)
+            {
+                health3SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+            }
+        }
+
+
+
+        if(Input.GetKeyDown(KeyCode.Q))
+        {
+            currenthealth--;
+        }
+
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            currenthealth--;
+        }
+
+
+
     }
 
 
