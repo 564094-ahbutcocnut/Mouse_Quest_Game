@@ -60,25 +60,30 @@ public class Player : MonoBehaviour
 
         if(health1Sprite != null)
         {
-            if(currenthealth > 0)
+
+            health1SpriteRenderer = health1Sprite.gameObject.GetComponent<SpriteRenderer>();
+            health2SpriteRenderer = health2Sprite.gameObject.GetComponent<SpriteRenderer>();
+            health3SpriteRenderer = health3Sprite.gameObject.GetComponent<SpriteRenderer>();
+
+            if (currenthealth > 0)
             {
-                health1SpriteRenderer.sprite = health1Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+                health1SpriteRenderer.sprite = hashealthsprite;
             }
             if(currenthealth > 1)
             {
-                health2SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+                health2SpriteRenderer.sprite = hashealthsprite;
             }
             if(currenthealth < 2)
             {
-                health2SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+                health2SpriteRenderer.sprite = DoesntHaveHealthsprite;
             }
             if(currenthealth > 2)
             {
-                health3SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+                health3SpriteRenderer.sprite = hashealthsprite;
             }
             if(currenthealth < 3)
             {
-                health3SpriteRenderer.sprite = health2Sprite.gameObject.GetComponent<SpriteRenderer>().sprite;
+                health3SpriteRenderer.sprite = DoesntHaveHealthsprite;
             }
         }
 
@@ -91,7 +96,7 @@ public class Player : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.E))
         {
-            currenthealth--;
+            currenthealth++;
         }
 
 
