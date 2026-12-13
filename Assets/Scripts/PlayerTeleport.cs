@@ -4,9 +4,11 @@ using UnityEngine;
 
 public class PlayerTeleport : MonoBehaviour
 {
-    public GameObject currentTeleporter;
+    [SerializeField] Player player;
+    [SerializeField] KeyPickUp keypickup;
+    [SerializeField] AreaTeleporter areateleporter;
 
-    [SerializeField] AreaTeleporter areateleport;
+    public GameObject currentTeleporter;
 
     bool hasvisitedlava;
 
@@ -14,12 +16,25 @@ public class PlayerTeleport : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.E))
         {
-            if (currentTeleporter != null)
+            if (areateleporter.IsLocked == true)
             {
-                transform.position = currentTeleporter.GetComponent<AreaTeleporter>().GetDestination().position;
-
-
+                if(player.hasKey == true)
+                {
+                    areateleporter.IsLocked = false;
+                    player.hasKey = false;
+                }
             }
+            if(areateleporter.IsLocked == false)
+            {
+
+                if (currentTeleporter != null)
+                {
+                    transform.position = currentTeleporter.GetComponent<AreaTeleporter>().GetDestination().position;
+
+
+                }
+            }
+
         }
 
     }

@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class AreaTeleporter : MonoBehaviour
 {
+
+    public bool IsLocked;
     [SerializeField] private Transform destination;
 
 

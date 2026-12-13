@@ -4,6 +4,9 @@ using System.Collections;
 
 public class Player : MonoBehaviour
 {
+    public bool hasKey = false;
+
+
     [SerializeField] GameObject playerWeapon;
 
     [SerializeField] private float speed;
