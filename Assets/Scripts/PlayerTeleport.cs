@@ -10,21 +10,27 @@ public class PlayerTeleport : MonoBehaviour
 
     public GameObject currentTeleporter;
 
-    bool hasvisitedlava;
-
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.R))
         {
-            if (areateleporter.IsLocked == true)
+            if (currentTeleporter.GetComponent<AreaTeleporter>().IsLocked == true)
             {
-                if(player.hasKey == true)
+
+                Debug.Log("thoe door is locked");
+                if (player.hasKey == true)
                 {
-                    areateleporter.IsLocked = false;
+                    currentTeleporter.GetComponent<AreaTeleporter>().IsLocked = false;
                     player.hasKey = false;
                 }
+                else if(player.hasKey == false)
+                {
+                    currentTeleporter.GetComponent<AreaTeleporter>().IsLocked = true;
+                    Debug.Log("thoe door is locked");
+                }
             }
-            if(areateleporter.IsLocked == false)
+
+            if (currentTeleporter.GetComponent<AreaTeleporter>().IsLocked == false)
             {
 
                 if (currentTeleporter != null)

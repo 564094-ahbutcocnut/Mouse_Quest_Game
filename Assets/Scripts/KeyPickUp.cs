@@ -24,6 +24,7 @@ public class KeyPickUp : MonoBehaviour
     {
         if(collision.CompareTag("Key"))
         {
+            Debug.Log("Touching the key");
             player.hasKey = true;
             Destroy(collision.gameObject);
         }

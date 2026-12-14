@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using System.Collections;
 
 public class Player : MonoBehaviour
@@ -17,9 +18,9 @@ public class Player : MonoBehaviour
     public GameObject health2Sprite;
     public GameObject health3Sprite;
 
-    SpriteRenderer health1SpriteRenderer;
-    SpriteRenderer health2SpriteRenderer;
-    SpriteRenderer health3SpriteRenderer;
+    Image health1SpriteRenderer;
+    Image health2SpriteRenderer;
+    Image health3SpriteRenderer;
     [SerializeField] public Sprite hashealthsprite;
     [SerializeField] public Sprite DoesntHaveHealthsprite;
 
@@ -64,9 +65,9 @@ public class Player : MonoBehaviour
         if(health1Sprite != null)
         {
 
-            health1SpriteRenderer = health1Sprite.gameObject.GetComponent<SpriteRenderer>();
-            health2SpriteRenderer = health2Sprite.gameObject.GetComponent<SpriteRenderer>();
-            health3SpriteRenderer = health3Sprite.gameObject.GetComponent<SpriteRenderer>();
+            health1SpriteRenderer = health1Sprite.gameObject.GetComponent<Image>();
+            health2SpriteRenderer = health2Sprite.gameObject.GetComponent<Image>();
+            health3SpriteRenderer = health3Sprite.gameObject.GetComponent<Image>();
 
             if (currenthealth > 0)
             {
@@ -113,6 +114,12 @@ public class Player : MonoBehaviour
                playerWeapon.SetActive(true);
         yield return new WaitForSeconds(0.2f);
         playerWeapon.SetActive(false);
+    }
+
+    public void Hit(int damage)
+    {
+        currenthealth -= damage;
+
     }
 
 }
