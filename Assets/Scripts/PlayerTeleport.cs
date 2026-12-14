@@ -5,7 +5,6 @@ using UnityEngine;
 public class PlayerTeleport : MonoBehaviour
 {
     [SerializeField] Player player;
-    [SerializeField] KeyPickUp keypickup;
     [SerializeField] AreaTeleporter areateleporter;
 
     public GameObject currentTeleporter;

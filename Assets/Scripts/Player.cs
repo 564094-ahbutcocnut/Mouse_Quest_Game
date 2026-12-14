@@ -5,6 +5,8 @@ using System.Collections;
 
 public class Player : MonoBehaviour
 {
+
+    public GameObject nearestkey;
     public bool hasKey = false;
 
 
@@ -62,7 +64,7 @@ public class Player : MonoBehaviour
             StartCoroutine(attack());
         }
 
-        if(health1Sprite != null)
+        if (health1Sprite != null)
         {
 
             health1SpriteRenderer = health1Sprite.gameObject.GetComponent<Image>();
@@ -73,19 +75,19 @@ public class Player : MonoBehaviour
             {
                 health1SpriteRenderer.sprite = hashealthsprite;
             }
-            if(currenthealth > 1)
+            if (currenthealth > 1)
             {
                 health2SpriteRenderer.sprite = hashealthsprite;
             }
-            if(currenthealth < 2)
+            if (currenthealth < 2)
             {
                 health2SpriteRenderer.sprite = DoesntHaveHealthsprite;
             }
-            if(currenthealth > 2)
+            if (currenthealth > 2)
             {
                 health3SpriteRenderer.sprite = hashealthsprite;
             }
-            if(currenthealth < 3)
+            if (currenthealth < 3)
             {
                 health3SpriteRenderer.sprite = DoesntHaveHealthsprite;
             }
@@ -93,7 +95,7 @@ public class Player : MonoBehaviour
 
 
 
-        if(Input.GetKeyDown(KeyCode.Q))
+        if (Input.GetKeyDown(KeyCode.Q))
         {
             currenthealth--;
         }
@@ -101,6 +103,12 @@ public class Player : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.E))
         {
             currenthealth++;
+        }
+
+        if(Input.GetKeyDown(KeyCode.F) && nearestkey != null)
+        {
+            hasKey = true;
+            Destroy(nearestkey);
         }
 
 
@@ -111,7 +119,7 @@ public class Player : MonoBehaviour
 
     public IEnumerator attack()
     {
-               playerWeapon.SetActive(true);
+        playerWeapon.SetActive(true);
         yield return new WaitForSeconds(0.2f);
         playerWeapon.SetActive(false);
     }
@@ -122,4 +130,19 @@ public class Player : MonoBehaviour
 
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Key"))
+        {
+            nearestkey = collision.gameObject;
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Key"))
+        {
+            nearestkey = null;
+        }
+    }
 }
