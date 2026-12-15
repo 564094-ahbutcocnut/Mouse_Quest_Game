@@ -4688,7 +4688,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Showdoorislocked: {fileID: 1928491690}
-  IsLocked: 0
+  IsLocked: 1
   destination: {fileID: 187438436}
 --- !u!61 &334820707
 BoxCollider2D:
