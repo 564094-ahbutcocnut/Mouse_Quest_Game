@@ -8,6 +8,13 @@ public class Player : MonoBehaviour
 
     public GameObject nearestkey;
     public bool hasKey = false;
+    public GameObject nearestCavekey;
+    public bool hasCaveKey = false;
+    public GameObject nearestMosskey;
+    public bool hasMossKey = false;
+    public GameObject nearestIcekey;
+    public bool hasIceKey = false;
+
 
 
     [SerializeField] GameObject playerWeapon;
@@ -136,6 +143,19 @@ public class Player : MonoBehaviour
         {
             nearestkey = collision.gameObject;
         }
+
+        if (collision.CompareTag("CaveKey"))
+        {
+            nearestCavekey = collision.gameObject;
+        }
+        if (collision.CompareTag("MossKey"))
+        {
+            nearestMosskey = collision.gameObject;
+        }
+        if (collision.CompareTag("IceKey"))
+        {
+            nearestIcekey = collision.gameObject;
+        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
@@ -143,6 +163,18 @@ public class Player : MonoBehaviour
         if (collision.CompareTag("Key"))
         {
             nearestkey = null;
+        }
+        if (collision.CompareTag("CaveKey"))
+        {
+            nearestCavekey = null;
+        }
+        if (collision.CompareTag("MossKey"))
+        {
+            nearestMosskey = null;
+        }
+        if (collision.CompareTag("IceKey"))
+        {
+            nearestIcekey = null;
         }
     }
 }
