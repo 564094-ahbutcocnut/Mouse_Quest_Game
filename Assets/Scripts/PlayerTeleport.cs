@@ -11,7 +11,7 @@ public class PlayerTeleport : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.R))
+        if (Input.GetKeyDown(KeyCode.E))
         {
             if (currentTeleporter.GetComponent<AreaTeleporter>().IsLocked == true)
             {

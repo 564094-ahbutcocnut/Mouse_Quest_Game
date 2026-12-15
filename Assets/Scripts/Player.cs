@@ -95,17 +95,17 @@ public class Player : MonoBehaviour
 
 
 
-        if (Input.GetKeyDown(KeyCode.Q))
+        if (Input.GetKeyDown(KeyCode.Alpha1))
         {
             currenthealth--;
         }
 
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.Alpha2))
         {
             currenthealth++;
         }
 
-        if(Input.GetKeyDown(KeyCode.F) && nearestkey != null)
+        if(Input.GetKeyDown(KeyCode.E) && nearestkey != null)
         {
             hasKey = true;
             Destroy(nearestkey);
