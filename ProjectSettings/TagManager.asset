@@ -6,6 +6,9 @@ TagManager:
   tags:
   - Teleporter
   - Key
+  - CaveKey
+  - MossKey
+  - IceKey
   layers:
   - Default
   - TransparentFX

@@ -383,7 +383,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1907824580}
+  RoomTeleportTo: RoomH
   IsLocked: 0
   destination: {fileID: 842575783}
 --- !u!61 &39381462
@@ -1541,7 +1543,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1347949389}
+  RoomTeleportTo: RoomI
   IsLocked: 0
   destination: {fileID: 1591629919}
 --- !u!61 &115833434
@@ -1727,7 +1731,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 95827966}
+  RoomTeleportTo: RoomP
   IsLocked: 0
   destination: {fileID: 1682955914}
 --- !u!61 &153728555
@@ -2088,7 +2094,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 33366603}
+  RoomTeleportTo: RoomA
   IsLocked: 0
   destination: {fileID: 334820705}
 --- !u!61 &187438438
@@ -2235,7 +2243,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 2126318108}
+  RoomTeleportTo: RoomD
   IsLocked: 0
   destination: {fileID: 667407692}
 --- !u!61 &196585377
@@ -2512,7 +2522,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1475762280}
+  RoomTeleportTo: RoomQ
   IsLocked: 0
   destination: {fileID: 429762620}
 --- !u!61 &220237391
@@ -2659,7 +2671,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 616364730}
+  RoomTeleportTo: RoomK
   IsLocked: 0
   destination: {fileID: 1585794861}
 --- !u!61 &222234755
@@ -3237,7 +3251,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1173120156}
+  RoomTeleportTo: RoomC
   IsLocked: 0
   destination: {fileID: 919493404}
 --- !u!61 &241701144
@@ -3384,7 +3400,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1159373523}
+  RoomTeleportTo: RoomO
   IsLocked: 0
   destination: {fileID: 592394862}
 --- !u!61 &243568176
@@ -3661,7 +3679,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1610814263}
+  RoomTeleportTo: RoomG
   IsLocked: 0
   destination: {fileID: 735692219}
 --- !u!61 &267626893
@@ -4037,6 +4057,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nearestkey: {fileID: 0}
   hasKey: 0
+  nearestCavekey: {fileID: 0}
+  hasCaveKey: 0
+  nearestMosskey: {fileID: 0}
+  hasMossKey: 0
+  nearestIcekey: {fileID: 0}
+  hasIceKey: 0
   playerWeapon: {fileID: 1239876499}
   speed: 5
   rotationSpeed: 720
@@ -4173,6 +4199,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 317481606}
   areateleporter: {fileID: 39381461}
+  currentRoom: RoomA
+  RoomA: {fileID: 1427162658}
+  RoomB: {fileID: 76110919}
+  RoomC: {fileID: 1008782815}
+  RoomD: {fileID: 1671105080}
+  RoomE: {fileID: 1259752017}
+  RoomF: {fileID: 1295448815}
+  RoomG: {fileID: 726621158}
+  RoomH: {fileID: 1193687481}
+  RoomI: {fileID: 47457907}
+  RoomJ: {fileID: 375169237}
+  RoomK: {fileID: 1323447479}
+  RoomL: {fileID: 137442878}
+  RoomM: {fileID: 1198616940}
+  RoomN: {fileID: 616143483}
+  RoomO: {fileID: 40569224}
+  RoomP: {fileID: 1473903706}
+  RoomQ: {fileID: 598433031}
+  RoomR: {fileID: 523194361}
   currentTeleporter: {fileID: 0}
 --- !u!1 &324914033
 GameObject:
@@ -4687,7 +4732,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1928491690}
+  RoomTeleportTo: RoomB
   IsLocked: 1
   destination: {fileID: 187438436}
 --- !u!61 &334820707
@@ -5217,7 +5264,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 501799297}
+  RoomTeleportTo: 
   IsLocked: 0
   destination: {fileID: 0}
 --- !u!61 &385436161
@@ -5728,7 +5777,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 2139296699}
+  RoomTeleportTo: RoomR
   IsLocked: 0
   destination: {fileID: 220237389}
 --- !u!61 &429762622
@@ -6579,7 +6630,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 53548957}
+  RoomTeleportTo: RoomF
   IsLocked: 0
   destination: {fileID: 1193842848}
 --- !u!61 &559024030
@@ -7054,7 +7107,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1906795230}
+  RoomTeleportTo: RoomA
   IsLocked: 0
   destination: {fileID: 243568174}
 --- !u!61 &592394864
@@ -7240,7 +7295,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 912934348}
+  RoomTeleportTo: RoomK
   IsLocked: 0
   destination: {fileID: 940714210}
 --- !u!61 &600161269
@@ -7510,7 +7567,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 528202785}
+  RoomTeleportTo: 
   IsLocked: 0
   destination: {fileID: 0}
 --- !u!61 &624991579
@@ -7741,7 +7800,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1439931639}
+  RoomTeleportTo: RoomL
   IsLocked: 0
   destination: {fileID: 2087453879}
 --- !u!61 &648544030
@@ -8186,7 +8247,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 106902615}
+  RoomTeleportTo: RoomE
   IsLocked: 0
   destination: {fileID: 196585375}
 --- !u!61 &667407694
@@ -9105,7 +9168,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1884402699}
+  RoomTeleportTo: RoomF
   IsLocked: 0
   destination: {fileID: 267626891}
 --- !u!61 &735692221
@@ -10451,7 +10516,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 895739760}
+  RoomTeleportTo: RoomA
   IsLocked: 0
   destination: {fileID: 39381460}
 --- !u!61 &842575785
@@ -10934,7 +11001,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1323961923}
+  RoomTeleportTo: RoomD
   IsLocked: 0
   destination: {fileID: 241701142}
 --- !u!61 &919493406
@@ -11165,7 +11234,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 2138927106}
+  RoomTeleportTo: RoomN
   IsLocked: 0
   destination: {fileID: 600161267}
 --- !u!61 &940714212
@@ -11772,7 +11843,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 959454001}
+  RoomTeleportTo: RoomQ
   IsLocked: 0
   destination: {fileID: 1201955942}
 --- !u!61 &979315110
@@ -13794,7 +13867,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1248927776}
+  RoomTeleportTo: RoomC
   IsLocked: 0
   destination: {fileID: 559024028}
 --- !u!61 &1193842850
@@ -14109,7 +14184,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1549807053}
+  RoomTeleportTo: RoomP
   IsLocked: 0
   destination: {fileID: 979315108}
 --- !u!61 &1201955944
@@ -14256,7 +14333,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1485897832}
+  RoomTeleportTo: RoomB
   IsLocked: 0
   destination: {fileID: 1988341880}
 --- !u!61 &1202287996
@@ -15969,7 +16048,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1639259502}
+  RoomTeleportTo: RoomP
   IsLocked: 0
   destination: {fileID: 1728048200}
 --- !u!61 &1415715985
@@ -17316,7 +17397,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 630877432}
+  RoomTeleportTo: RoomM
   IsLocked: 0
   destination: {fileID: 1834443069}
 --- !u!61 &1556200442
@@ -17891,7 +17974,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1387770296}
+  RoomTeleportTo: RoomJ
   IsLocked: 0
   destination: {fileID: 222234753}
 --- !u!61 &1585794863
@@ -18038,7 +18123,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 334643875}
+  RoomTeleportTo: RoomH
   IsLocked: 0
   destination: {fileID: 115833432}
 --- !u!61 &1591629921
@@ -18697,7 +18784,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 903483542}
+  RoomTeleportTo: RoomI
   IsLocked: 0
   destination: {fileID: 1767324092}
 --- !u!61 &1652893959
@@ -19013,7 +19102,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1581898087}
+  RoomTeleportTo: RoomO
   IsLocked: 0
   destination: {fileID: 153728553}
 --- !u!61 &1682955916
@@ -19374,7 +19465,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1483046080}
+  RoomTeleportTo: RoomN
   IsLocked: 0
   destination: {fileID: 1415715983}
 --- !u!61 &1728048202
@@ -19651,7 +19744,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 2091325182}
+  RoomTeleportTo: RoomJ
   IsLocked: 0
   destination: {fileID: 1652893957}
 --- !u!61 &1767324094
@@ -20142,7 +20237,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 897997985}
+  RoomTeleportTo: RoomL
   IsLocked: 0
   destination: {fileID: 1556200440}
 --- !u!61 &1834443071
@@ -21908,7 +22005,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 663972513}
+  RoomTeleportTo: RoomC
   IsLocked: 0
   destination: {fileID: 1202287994}
 --- !u!61 &1988341882
@@ -22529,7 +22628,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9cee464960f6749b60c47235da7706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerTeleport: {fileID: 317481610}
   Showdoorislocked: {fileID: 1102711202}
+  RoomTeleportTo: RoomK
   IsLocked: 0
   destination: {fileID: 648544028}
 --- !u!61 &2087453881
