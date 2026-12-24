@@ -71,6 +71,34 @@ public class Player : MonoBehaviour
             StartCoroutine(attack());
         }
 
+        
+
+
+
+        if (Input.GetKeyDown(KeyCode.Alpha1))
+        {
+            currenthealth--;
+            UpdateHealth();
+        }
+
+        if (Input.GetKeyDown(KeyCode.Alpha2))
+        {
+            currenthealth++;
+            UpdateHealth();
+        }
+
+        if(Input.GetKeyDown(KeyCode.E) && nearestkey != null)
+        {
+            hasKey = true;
+            Destroy(nearestkey);
+        }
+
+
+
+    }
+
+    public void UpdateHealth()
+    {
         if (health1Sprite != null)
         {
 
@@ -100,27 +128,8 @@ public class Player : MonoBehaviour
             }
         }
 
-
-
-        if (Input.GetKeyDown(KeyCode.Alpha1))
-        {
-            currenthealth--;
-        }
-
-        if (Input.GetKeyDown(KeyCode.Alpha2))
-        {
-            currenthealth++;
-        }
-
-        if(Input.GetKeyDown(KeyCode.E) && nearestkey != null)
-        {
-            hasKey = true;
-            Destroy(nearestkey);
-        }
-
-
-
     }
+
 
 
 
